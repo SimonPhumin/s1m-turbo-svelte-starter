@@ -2,7 +2,7 @@
 
 This Turborepo monorepository features my mono repo boilerplate based on turbo, svelte kit, TypeScript, ESLint, Prettier, and Playwright for e2e testing. This setup provides a complete development environment with shared packages, type safety, code quality tools, and testing capabilities to help you run and deploy apps as quickly as possible.
 
-This repo shows Vercel deployment configuration with an example website hosted at [turbo-svelte-starter.simonphum.in](https://turbo-svelte-starter.simonphum.in).
+This repo shows Vercel deployment configuration.
 
 ## What's inside?
 
